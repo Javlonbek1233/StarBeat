@@ -1,0 +1,6 @@
+{
+  "name": "StarBeat",
+  "description": "Futuristic music artist showcase platform featuring real-time interactive audio visualizers, high-fidelity neon styling, artist portfolios, live event booking, community feeds, and a server-side Gemini AI music recommendation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
